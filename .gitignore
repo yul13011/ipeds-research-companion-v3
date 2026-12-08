@@ -1,0 +1,49 @@
+# Python environment: never in git. Rebuilt from version 2's requirements.txt (see DECISIONS.md).
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data: never in git. The one database lives in version 2 and is read in place.
+data/
+*.db
+*.sqlite
+*.sqlite-journal
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.accdb
+*.mdb
+*.xlsx
+# CSV files only inside docs/ and tests/ (evaluation sets, gold answers, test fixtures)
+*.csv
+!docs/**/*.csv
+!tests/**/*.csv
+
+# Local logs
+logs/
+*.log
+
+# Secrets: API keys, environment files, service-account and other credentials
+.env
+.env.*
+secrets.toml
+.streamlit/secrets.toml
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+*credentials*.json
+service_account*.json
+*service-account*.json
+*serviceaccount*.json
+client_secret*.json
+Service Account Key/
+
+# Editors and Office lock files
+~$*
+.vscode/
+.idea/
